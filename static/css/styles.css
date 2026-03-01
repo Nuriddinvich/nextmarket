@@ -1,7 +1,7 @@
-/* Main App Styles - Bonum Fast Food */
+/* Main App Styles - NextMarket */
 :root {
-    --primary-yellow: #e63030;
-    --hover-yellow: #c42020;
+    --primary-yellow: #F5A623;
+    --hover-yellow: #E09510;
     --bg-main: #ffffff;
     --bg-secondary: #f7f7f7;
     --bg-card: #ffffff;
@@ -9,10 +9,10 @@
     --text-muted: #8b8e99;
     --text-gray: #4d4f59;
     --border-color: #e2eaf1;
-    --accent-color: #e63030;
+    --accent-color: #F5A623;
     color-scheme: light;
-    --uzum-purple: #e63030;
-    --uzum-yellow: #e63030;
+    --uzum-purple: #F5A623;
+    --uzum-yellow: #F5A623;
     --uzum-gray: #8b8e99;
     --uzum-border: #e2eaf1;
     --uzum-dark: #1f2026;
